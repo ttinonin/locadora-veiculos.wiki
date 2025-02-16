@@ -2,13 +2,19 @@
 
 ## Documentação dos Casos de Uso
 
-| Nome do Caso de Uso  | Realizar locação |
+| **Nome do Caso de Uso**  | Realizar locação |
 | ------------- | ------------- |
-| Caso de Uso Geral  |   |
-| Ator Principal  | Cliente |
-| Atores Secundários  | Atendente |
-| Resumo  | Esse caso de uso descreve as etapas percorridas pelo cliente para realizar a locação de um veículo  |
-| Pré-Condições | O cliente já deve estar cadastrado |
-| Pós-Condições | O cliente deve pagar eventuais multas geradas pelo DETRAN |
+| **Caso de Uso Geral**  |   |
+| **Ator Principal**  | Cliente |
+| **Atores Secundários**  | Atendente |
+| **Resumo**  | Esse caso de uso descreve as etapas percorridas pelo cliente para realizar a locação de um veículo  |
+| **Pré-Condições** | O cliente já deve estar cadastrado |
+| **Pós-Condições** | O cliente deve pagar eventuais multas geradas pelo DETRAN |
 | **Fluxo Principal** |  |
-| Ações do Ator | Ações do sistema |
+| **Ações do Ator | **Ações do sistema** |
+| 1. Informar código de cadastro |  |
+|  | 2. Consultar cadastro de cliente |
+|  | 3. Verificar a existência de locações pendentes |
+|  | 4. Validar documentos do cliente |
+| 5. Informar a categoria de veículo que deseja alugar |  |
+|  | 6. Liberar cliente ao pátio |
