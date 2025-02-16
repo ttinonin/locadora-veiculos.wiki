@@ -19,4 +19,6 @@
 | 5. Informar a categoria de veículo que deseja alugar |  |
 |  | 6. Liberar cliente ao pátio |
 |  | 7. Liberar veículo |
-| **Restrições/Validações** | 1. Só pode haver locação caso os documentos estejam validados | 2. Só pode haver locação caso não hajam locações pendentes |
+| **Restrições/Validações** | |
+| 1. Só pode haver locação caso os documentos estejam validados |  |
+| 2. Só pode haver locação caso não hajam locações pendentes |  |
