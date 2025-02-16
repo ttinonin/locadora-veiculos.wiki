@@ -2,11 +2,25 @@
 
 ## Documentação dos Casos de Uso
 
+| **Nome do Caso de Uso**  | Realizar cadastro |
+| ------------- | ------------- |
+| **Caso de Uso Geral**  |   |
+| **Ator Principal**  | Cliente |
+| **Atores Secundários**  | Atendente |
+| **Resumo**  | Esse caso de uso descreve as etapas percorridas pelo cliente para realizar o cadastro no sistema  |
+| **Pré-Condições** |  |
+| **Pós-Condições** |  |
+| **Fluxo Principal** |  |
+| **Ações do Ator** | **Ações do sistema** |
+| 1. Informar documentos ao atendente |  |
+|  | 2. Cadastrar dados pessoais do cliente |
+|  | 3. Informar ao cliente o código de cadastro |
+
 | **Nome do Caso de Uso**  | Realizar locação |
 | ------------- | ------------- |
 | **Caso de Uso Geral**  |   |
-| **Ator Principal**  | Cliente, Time do pátio |
-| **Atores Secundários**  | Atendente |
+| **Ator Principal**  | Cliente |
+| **Atores Secundários**  | Atendente, Time do pátio |
 | **Resumo**  | Esse caso de uso descreve as etapas percorridas pelo cliente para realizar a locação de um veículo  |
 | **Pré-Condições** | O cliente já deve estar cadastrado |
 | **Pós-Condições** | O cliente deve pagar eventuais multas geradas pelo DETRAN |
@@ -22,6 +36,13 @@
 | **Restrições/Validações** | |
 | 1. Só pode haver locação caso os documentos estejam validados |  |
 | 2. Só pode haver locação caso não hajam locações pendentes |  |
+| **Fluxo Alternativo** |  |
+| **Ações do Ator** | **Ações do sistema** |
+| 1. Realizar login no portal com seu código de cadastro |  |
+| 2. Informar a categoria de veículo que deseja alugar |  |
+| 3. Confirmar locação |  |
+|  | 4. Avisar o time do pátio sobre a eventual retirada do veículo |
+| 5. Após 4h retirar o veículo do pátio |  |
 | **Fluxo de Exceção I - Documentos Irregulares** |  |
 | **Ações do Ator** | **Ações do sistema** |
 |  | 1. Executar Caso de Uso Recusar Locação |
