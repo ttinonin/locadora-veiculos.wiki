@@ -1,1 +1,12 @@
 ![](https://github.com/ttinonin/locadora-veiculos/blob/466f70f9da13e03af669c55cb532bc54608540d7/Casos%20de%20Uso/casos_de_uso.png)
+
+## Documentação dos Casos de Uso
+
+| Nome do Caso de Uso  | Realizar locação |
+| ------------- | ------------- |
+| Caso de Uso Geral  |   |
+| Ator Principal  | Cliente |
+| Atores Secundários  | Atendente |
+| Resumo  | Esse caso de uso descreve as etapas percorridas pelo cliente para realizar a locação de um veículo  |
+| Pré-Condições | O cliente já deve estar cadastrado |
+| Pós-Condições | O cliente deve pagar eventuais multas geradas pelo DETRAN |
