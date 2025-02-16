@@ -22,13 +22,13 @@
 | **Restrições/Validações** | |
 | 1. Só pode haver locação caso os documentos estejam validados |  |
 | 2. Só pode haver locação caso não hajam locações pendentes |  |
-| **Fluxo Alternativo I - Documentos Irregulares** |  |
+| **Fluxo de Exceção I - Documentos Irregulares** |  |
 | **Ações do Ator** | **Ações do sistema** |
 |  | 1. Executar Caso de Uso Recusar Locação |
-| **Fluxo Alternativo II - Locações Pendentes** |  |
+| **Fluxo de Exceção II - Locações Pendentes** |  |
 | **Ações do Ator** | **Ações do sistema** |
 |  | 1. Executar Caso de Uso Recusar Locação |
-| **Fluxo Alternativo III - Cliente não cadastrado** |  |
+| **Fluxo de Exceção III - Cliente não cadastrado** |  |
 | **Ações do Ator** | **Ações do sistema** |
 |  | 1. Executar Caso de Uso Recusar Locação |
 | 2. Executar Caso de Uso Realizar Cadastro |  |
