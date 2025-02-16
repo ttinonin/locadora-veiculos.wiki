@@ -10,6 +10,5 @@
 | Resumo  | Esse caso de uso descreve as etapas percorridas pelo cliente para realizar a locação de um veículo  |
 | Pré-Condições | O cliente já deve estar cadastrado |
 | Pós-Condições | O cliente deve pagar eventuais multas geradas pelo DETRAN |
-| Fluxo Principal |  |
-| ------------- | ------------- |
+| **Fluxo Principal** |  |
 | Ações do Ator | Ações do sistema |
