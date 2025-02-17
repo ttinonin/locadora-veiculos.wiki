@@ -53,3 +53,66 @@
 | **Ações do Ator** | **Ações do sistema** |
 |  | 1. Executar Caso de Uso Recusar Locação |
 | 2. Executar Caso de Uso Realizar Cadastro |  |
+
+| **Nome do Caso de Uso**  | Recusar locação |
+| ------------- | ------------- |
+| **Caso de Uso Geral**  |   |
+| **Ator Principal**  | Atendente |
+| **Atores Secundários**  | Cliente |
+| **Resumo**  | Esse caso de uso descreve as etapas percorridas pelo atendente para recusar a locação de um veículo  |
+| **Pré-Condições** |  |
+| **Pós-Condições** | O cliente deve ser instruído como prosseguir. |
+| **Fluxo Principal** |  |
+| **Ações do Ator** | **Ações do sistema** |
+|  | 1. Recusar locação |
+|  | 2. Instruir o cliente aos próximos passos |
+
+| **Nome do Caso de Uso**  | Verificar locações pendentes |
+| ------------- | ------------- |
+| **Caso de Uso Geral**  |   |
+| **Ator Principal**  | Atendente |
+| **Atores Secundários**  | Cliente |
+| **Resumo**  | Esse caso de uso descreve as etapas percorridas pelo atendente para verificar locações de um cliente  |
+| **Pré-Condições** | O cliente deve possuir um cadastro |
+| **Pós-Condições** |  |
+| **Fluxo Principal** |  |
+| **Ações do Ator** | **Ações do sistema** |
+| 1. Informar o código de cadastro |  |
+|  | 2. Verificar existência de locações pendentes |
+|  | 3. Prosseguir a locação do cliente |
+| **Fluxo de Exceção - Locação Pendente** |  |
+| **Ações do Ator** | **Ações do sistema** |
+|  | 1. Executar Caso de Uso Recusar Locação |
+
+| **Nome do Caso de Uso**  | Validar documentos |
+| ------------- | ------------- |
+| **Caso de Uso Geral**  |   |
+| **Ator Principal**  | Atendente |
+| **Atores Secundários**  | Cliente |
+| **Resumo**  | Esse caso de uso descreve as etapas percorridas pelo atendente para verificar documentos de um cliente  |
+| **Pré-Condições** | O cliente deve possuir um cadastro |
+| **Pós-Condições** |  |
+| **Fluxo Principal** |  |
+| **Ações do Ator** | **Ações do sistema** |
+| 1. Informar o código de cadastro |  |
+|  | 2. Executar caso de uso Verificar locações pendentes |
+|  | 3. Reconhecer os documentos do cliente  |
+|  | 3. Prosseguir a locação do cliente |
+| **Fluxo de Exceção - Documentos Irregulares** |  |
+| **Ações do Ator** | **Ações do sistema** |
+|  | 1. Executar Caso de Uso Recusar Locação |
+
+| **Nome do Caso de Uso**  | Liberar cliente ao pátio |
+| ------------- | ------------- |
+| **Caso de Uso Geral**  |   |
+| **Ator Principal**  | Atendente |
+| **Atores Secundários**  | Cliente |
+| **Resumo**  | Esse caso de uso descreve as etapas percorridas pelo atendente para liberar o cliente ao pátio |
+| **Pré-Condições** | O cliente deve possuir um cadastro |
+| **Pós-Condições** | O veículo deve ser liberado pelo time do pátio |
+| **Fluxo Principal** |  |
+| **Ações do Ator** | **Ações do sistema** |
+| 1. Informar o código de cadastro |  |
+|  | 2. Executar caso de uso Verificar locações pendentes |
+|  | 3. Executar caso de uso Validar documentos |
+|  | 3. Liberar cliente ao pátio |
