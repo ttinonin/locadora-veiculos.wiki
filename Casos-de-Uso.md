@@ -2,6 +2,8 @@
 
 ## Documentação dos Casos de Uso
 
+### UC01 - Realizar cadastro
+
 | **Nome do Caso de Uso**  | Realizar cadastro |
 | ------------- | ------------- |
 | **Caso de Uso Geral**  |   |
@@ -15,6 +17,8 @@
 | 1. Informar documentos ao atendente |  |
 |  | 2. Cadastrar dados pessoais do cliente |
 |  | 3. Informar ao cliente o código de cadastro |
+
+### UC02 - Realizar locação
 
 | **Nome do Caso de Uso**  | Realizar locação |
 | ------------- | ------------- |
@@ -54,6 +58,8 @@
 |  | 1. Executar Caso de Uso Recusar Locação |
 | 2. Executar Caso de Uso Realizar Cadastro |  |
 
+### UC03 - Recusar locação
+
 | **Nome do Caso de Uso**  | Recusar locação |
 | ------------- | ------------- |
 | **Caso de Uso Geral**  |   |
@@ -66,6 +72,8 @@
 | **Ações do Ator** | **Ações do sistema** |
 |  | 1. Recusar locação |
 |  | 2. Instruir o cliente aos próximos passos |
+
+### UC04 - Verificar locações pendentes
 
 | **Nome do Caso de Uso**  | Verificar locações pendentes |
 | ------------- | ------------- |
@@ -84,6 +92,8 @@
 | **Ações do Ator** | **Ações do sistema** |
 |  | 1. Executar Caso de Uso Recusar Locação |
 
+### UC05 - Validar documentos
+
 | **Nome do Caso de Uso**  | Validar documentos |
 | ------------- | ------------- |
 | **Caso de Uso Geral**  |   |
@@ -101,6 +111,8 @@
 | **Fluxo de Exceção - Documentos Irregulares** |  |
 | **Ações do Ator** | **Ações do sistema** |
 |  | 1. Executar Caso de Uso Recusar Locação |
+
+### UC06 - Liberar cliente ao pátio
 
 | **Nome do Caso de Uso**  | Liberar cliente ao pátio |
 | ------------- | ------------- |
